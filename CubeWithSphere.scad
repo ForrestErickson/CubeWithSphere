@@ -8,7 +8,12 @@ Summary: A simple OpenSCAD file to practice not only OpenSCAD but also Git and G
 
 // Add a cube of equal size 1 cm.
 
- cube(size = [1, 1, 1], center = true);
+cube(size = [1, 1, 1], center = true);
+ 
+translate([0,0,0.95]) 
+   sphere(0.5,$fn = 150, center = true);
+   
+ 
  
  
  
