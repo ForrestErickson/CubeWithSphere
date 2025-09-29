@@ -6,4 +6,9 @@ Summary: A simple OpenSCAD file to practice not only OpenSCAD but also Git and G
 
 */
 
+// Add a cube of equal size 1 cm.
 
+ cube(size = [1, 1, 1], center = true);
+ 
+ 
+ 
